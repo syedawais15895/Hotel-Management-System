@@ -1,0 +1,110 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>@ViewData["Title"]</title>
+     <style>
+       
+        h2 {
+            color: #000000;
+            text-align: center;
+            font-weight: bold;
+            font-size: 1.5em;
+            margin-top: 10px;
+            text-transform: uppercase;
+            letter-spacing: 0px;
+        }
+
+        h3 {
+            color: #555555;
+            text-align: center;
+            font-weight: normal;
+            font-size: 1.5em;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="Headingline">
+        <h2>Welcome to Royal Hotels</h2></div>
+    <h3>Dear Guest, Please book now. Before booking please see the rooms below</h3>
+
+    <div class="myDiv">
+        <img src="/images/hotel.jpg" alt="Jane">
+    </div>
+
+    <div class="card">
+        <img src="/images/deluxe1.jpg" alt="Jane">
+        <div class="container">
+            <h2>Deluxe Room 1</h2>
+            <a asp-controller="Bookings" asp-action="Create">
+           <input type="button" class="btn custom-book-btn" value="Book Now">
+
+            </a>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="/images/deluxe2.jpg" alt="Jane">
+        <div class="container">
+            <h2>Deluxe Room 2</h2>
+            <a asp-controller="Bookings" asp-action="Create">
+               <input type="button" class="btn custom-book-btn" value="Book Now">
+
+            </a>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="/images/double.jpg" alt="Jane">
+        <div class="container">
+            <h2>Double Room</h2>
+            <a asp-controller="Bookings" asp-action="Create">
+                <input type="button" class="btn custom-book-btn" value="Book Now">
+
+            </a>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="/images/single.jpg" alt="Jane">
+        <div class="container">
+            <h2>Single Room</h2>
+            <a asp-controller="Bookings" asp-action="Create">
+                <input type="button" class="btn custom-book-btn" value="Book Now">
+
+            </a>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="/images/triple.jpg" alt="Jane">
+        <div class="container">
+            <h2>Triple Room</h2>
+            <a asp-controller="Bookings" asp-action="Create">
+                <input type="button" class="btn custom-book-btn" value="Book Now">
+
+            </a>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="/images/standard.jpg" alt="Jane">
+        <div class="container">
+            <h2>Std Room</h2>
+            <a asp-controller="Bookings" asp-action="Create">
+               <input type="button" class="btn custom-book-btn" value="Book Now">
+
+            </a>
+        </div>
+    </div>
+
+
+
+</body>
+</html>
+

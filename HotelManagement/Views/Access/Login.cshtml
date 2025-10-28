@@ -1,0 +1,90 @@
+﻿@model HotelManagement.Models.VMLogin;
+
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="//maxcdn.bootstrapcdn.com/bootstrap/4.1.1/css/bootstrap.min.css" rel="stylesheet">
+    <script src="//maxcdn.bootstrapcdn.com/bootstrap/4.1.1/js/bootstrap.min.js"></script>
+    <script src="//cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #ff6a00;
+            height: 100vh;
+            font-family: Arial, sans-serif;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        #login-box {
+            max-width: 400px;
+            padding: 40px;
+            border: 1px solid #ccc;
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px 0px #000;
+        }
+
+        h3.text-center {
+            font-weight: bold;
+            color: #333;
+        }
+
+        .form-group label {
+            color:  chocolate;
+        }
+
+        .btn-info {
+            background-color: #FFA500;
+            border: none;
+            width: 100%;
+            padding: 10px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+            .btn-info:hover {
+                background-color: #FFFF00;
+            }
+
+        label[for="ValidateMessage"] {
+            color: red;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="login-box">
+        @using (Html.BeginForm("Login", "Access", FormMethod.Post))
+        {
+            <h3 class="text-center">Login</h3>
+            <div class="form-group">
+                <label for="username">Email:</label><br>
+                @Html.TextBoxFor(m => m.Email, new { @class = "form-control", @placeholder = "Email", @required = true })
+            </div>
+            <div class="form-group">
+                <label for="password">Password:</label><br>
+                @Html.PasswordFor(m => m.Password, new { @class = "form-control", @placeholder = "Password", @required = true })
+            </div>
+            <div class="form-group">
+                <input type="submit" name="submit" class="btn btn-info" value="Login">
+            </div>
+
+            @if (ViewData["ValidateMessage"] != null)
+            {
+                <label for="ValidateMessage">@ViewData["ValidateMessage"]</label>
+            }
+        }
+    </div>
+
+</body>
+</html>

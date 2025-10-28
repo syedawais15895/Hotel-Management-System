@@ -1,0 +1,648 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\syeda\\Desktop\\HotelManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|c:\\users\\syeda\\desktop\\hotelmanagement\\hotelmanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|solutionrelative:hotelmanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|c:\\users\\syeda\\desktop\\hotelmanagement\\hotelmanagement\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|solutionrelative:hotelmanagement\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|c:\\users\\syeda\\desktop\\hotelmanagement\\hotelmanagement\\controllers\\bookingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|solutionrelative:hotelmanagement\\controllers\\bookingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|c:\\users\\syeda\\desktop\\hotelmanagement\\hotelmanagement\\controllers\\accesscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|solutionrelative:hotelmanagement\\controllers\\accesscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|c:\\users\\syeda\\desktop\\hotelmanagement\\hotelmanagement\\views\\payments\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|solutionrelative:hotelmanagement\\views\\payments\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|c:\\users\\syeda\\desktop\\hotelmanagement\\hotelmanagement\\views\\bookings\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|solutionrelative:hotelmanagement\\views\\bookings\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|c:\\users\\syeda\\desktop\\hotelmanagement\\hotelmanagement\\views\\bookings\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|solutionrelative:hotelmanagement\\views\\bookings\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|c:\\users\\syeda\\desktop\\hotelmanagement\\hotelmanagement\\views\\payments\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|solutionrelative:hotelmanagement\\views\\payments\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|c:\\users\\syeda\\desktop\\hotelmanagement\\hotelmanagement\\views\\payments\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|solutionrelative:hotelmanagement\\views\\payments\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|c:\\users\\syeda\\desktop\\hotelmanagement\\hotelmanagement\\views\\payments\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|solutionrelative:hotelmanagement\\views\\payments\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|c:\\users\\syeda\\desktop\\hotelmanagement\\hotelmanagement\\controllers\\paymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|solutionrelative:hotelmanagement\\controllers\\paymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|c:\\users\\syeda\\desktop\\hotelmanagement\\hotelmanagement\\models\\vmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|solutionrelative:hotelmanagement\\models\\vmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|c:\\users\\syeda\\desktop\\hotelmanagement\\hotelmanagement\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|solutionrelative:hotelmanagement\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|c:\\users\\syeda\\desktop\\hotelmanagement\\hotelmanagement\\views\\bookings\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|solutionrelative:hotelmanagement\\views\\bookings\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|c:\\users\\syeda\\desktop\\hotelmanagement\\hotelmanagement\\migrations\\paymentsdb\\paymentsdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|solutionrelative:hotelmanagement\\migrations\\paymentsdb\\paymentsdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|c:\\users\\syeda\\desktop\\hotelmanagement\\hotelmanagement\\migrations\\paymentsdb\\20241106175252_fourth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|solutionrelative:hotelmanagement\\migrations\\paymentsdb\\20241106175252_fourth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|c:\\users\\syeda\\desktop\\hotelmanagement\\hotelmanagement\\payment\\paymentsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|solutionrelative:hotelmanagement\\payment\\paymentsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|c:\\users\\syeda\\desktop\\hotelmanagement\\hotelmanagement\\payment\\payments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|solutionrelative:hotelmanagement\\payment\\payments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|c:\\users\\syeda\\desktop\\hotelmanagement\\hotelmanagement\\room\\roomsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|solutionrelative:hotelmanagement\\room\\roomsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|c:\\users\\syeda\\desktop\\hotelmanagement\\hotelmanagement\\room\\rooms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|solutionrelative:hotelmanagement\\room\\rooms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|c:\\users\\syeda\\desktop\\hotelmanagement\\hotelmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|solutionrelative:hotelmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|c:\\users\\syeda\\desktop\\hotelmanagement\\hotelmanagement\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|solutionrelative:hotelmanagement\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|c:\\users\\syeda\\desktop\\hotelmanagement\\hotelmanagement\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|solutionrelative:hotelmanagement\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|c:\\users\\syeda\\desktop\\hotelmanagement\\hotelmanagement\\views\\access\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|solutionrelative:hotelmanagement\\views\\access\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|c:\\users\\syeda\\desktop\\hotelmanagement\\hotelmanagement\\guest\\guestsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|solutionrelative:hotelmanagement\\guest\\guestsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|c:\\users\\syeda\\desktop\\hotelmanagement\\hotelmanagement\\guest\\guests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|solutionrelative:hotelmanagement\\guest\\guests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|c:\\users\\syeda\\desktop\\hotelmanagement\\hotelmanagement\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|solutionrelative:hotelmanagement\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|c:\\users\\syeda\\desktop\\hotelmanagement\\hotelmanagement\\controllers\\roomscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|solutionrelative:hotelmanagement\\controllers\\roomscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|c:\\users\\syeda\\desktop\\hotelmanagement\\hotelmanagement\\views\\guests\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|solutionrelative:hotelmanagement\\views\\guests\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|c:\\users\\syeda\\desktop\\hotelmanagement\\hotelmanagement\\views\\guests\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|solutionrelative:hotelmanagement\\views\\guests\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|c:\\users\\syeda\\desktop\\hotelmanagement\\hotelmanagement\\views\\guests\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|solutionrelative:hotelmanagement\\views\\guests\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|c:\\users\\syeda\\desktop\\hotelmanagement\\hotelmanagement\\views\\guests\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|solutionrelative:hotelmanagement\\views\\guests\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|c:\\users\\syeda\\desktop\\hotelmanagement\\hotelmanagement\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|solutionrelative:hotelmanagement\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|c:\\users\\syeda\\desktop\\hotelmanagement\\hotelmanagement\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|solutionrelative:hotelmanagement\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|c:\\users\\syeda\\desktop\\hotelmanagement\\hotelmanagement\\controllers\\guestscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|solutionrelative:hotelmanagement\\controllers\\guestscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|c:\\users\\syeda\\desktop\\hotelmanagement\\hotelmanagement\\migrations\\20241105192818_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|solutionrelative:hotelmanagement\\migrations\\20241105192818_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|c:\\users\\syeda\\desktop\\hotelmanagement\\hotelmanagement\\booking\\bookingsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|solutionrelative:hotelmanagement\\booking\\bookingsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|c:\\users\\syeda\\desktop\\hotelmanagement\\hotelmanagement\\booking\\bookings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|solutionrelative:hotelmanagement\\booking\\bookings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|c:\\users\\syeda\\desktop\\hotelmanagement\\hotelmanagement\\migrations\\guestsdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B98B68DC-4C4F-4AEA-AE17-37B465BB78E8}|HotelManagement\\HotelManagement.csproj|solutionrelative:hotelmanagement\\migrations\\guestsdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Views\\Bookings\\Delete.cshtml",
+              "RelativeDocumentMoniker": "HotelManagement\\Views\\Bookings\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Views\\Bookings\\Delete.cshtml",
+              "RelativeToolTip": "HotelManagement\\Views\\Bookings\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-06T17:26:55.946Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "HotelManagement\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Properties\\launchSettings.json",
+              "RelativeToolTip": "HotelManagement\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-12-20T11:52:54.847Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Views\\Payments\\Delete.cshtml",
+              "RelativeDocumentMoniker": "HotelManagement\\Views\\Payments\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Views\\Payments\\Delete.cshtml",
+              "RelativeToolTip": "HotelManagement\\Views\\Payments\\Delete.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-06T17:57:06.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BookingsController.cs",
+              "DocumentMoniker": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Controllers\\BookingsController.cs",
+              "RelativeDocumentMoniker": "HotelManagement\\Controllers\\BookingsController.cs",
+              "ToolTip": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Controllers\\BookingsController.cs",
+              "RelativeToolTip": "HotelManagement\\Controllers\\BookingsController.cs",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAIwIcAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-06T17:22:34.25Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Accesscontroller.cs",
+              "DocumentMoniker": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Controllers\\Accesscontroller.cs",
+              "RelativeDocumentMoniker": "HotelManagement\\Controllers\\Accesscontroller.cs",
+              "ToolTip": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Controllers\\Accesscontroller.cs",
+              "RelativeToolTip": "HotelManagement\\Controllers\\Accesscontroller.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-05T12:27:14.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Views\\Bookings\\Create.cshtml",
+              "RelativeDocumentMoniker": "HotelManagement\\Views\\Bookings\\Create.cshtml",
+              "ToolTip": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Views\\Bookings\\Create.cshtml",
+              "RelativeToolTip": "HotelManagement\\Views\\Bookings\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-19T05:49:50.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Views\\Bookings\\Edit.cshtml",
+              "RelativeDocumentMoniker": "HotelManagement\\Views\\Bookings\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Views\\Bookings\\Edit.cshtml",
+              "RelativeToolTip": "HotelManagement\\Views\\Bookings\\Edit.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAADwvykAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-19T05:57:33.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\appsettings.json",
+              "RelativeDocumentMoniker": "HotelManagement\\appsettings.json",
+              "ToolTip": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\appsettings.json",
+              "RelativeToolTip": "HotelManagement\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-11-05T18:49:13.695Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Views\\Payments\\Details.cshtml",
+              "RelativeDocumentMoniker": "HotelManagement\\Views\\Payments\\Details.cshtml",
+              "ToolTip": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Views\\Payments\\Details.cshtml",
+              "RelativeToolTip": "HotelManagement\\Views\\Payments\\Details.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-19T05:04:49.174Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PaymentsController.cs",
+              "DocumentMoniker": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Controllers\\PaymentsController.cs",
+              "RelativeDocumentMoniker": "HotelManagement\\Controllers\\PaymentsController.cs",
+              "ToolTip": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Controllers\\PaymentsController.cs",
+              "RelativeToolTip": "HotelManagement\\Controllers\\PaymentsController.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAiwEgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-06T17:54:31.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "VMLogin.cs",
+              "DocumentMoniker": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Models\\VMLogin.cs",
+              "RelativeDocumentMoniker": "HotelManagement\\Models\\VMLogin.cs",
+              "ToolTip": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Models\\VMLogin.cs",
+              "RelativeToolTip": "HotelManagement\\Models\\VMLogin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-19T04:57:00.689Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Views\\Payments\\Index.cshtml",
+              "RelativeDocumentMoniker": "HotelManagement\\Views\\Payments\\Index.cshtml",
+              "ToolTip": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Views\\Payments\\Index.cshtml",
+              "RelativeToolTip": "HotelManagement\\Views\\Payments\\Index.cshtml",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAkwCEAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-06T17:58:14.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Views\\Payments\\Create.cshtml",
+              "RelativeDocumentMoniker": "HotelManagement\\Views\\Payments\\Create.cshtml",
+              "ToolTip": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Views\\Payments\\Create.cshtml",
+              "RelativeToolTip": "HotelManagement\\Views\\Payments\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-06T17:56:46.169Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "HotelManagement\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "HotelManagement\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-19T04:57:03.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "20241106175252_fourth.cs",
+              "DocumentMoniker": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Migrations\\PaymentsDb\\20241106175252_fourth.cs",
+              "RelativeDocumentMoniker": "HotelManagement\\Migrations\\PaymentsDb\\20241106175252_fourth.cs",
+              "ToolTip": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Migrations\\PaymentsDb\\20241106175252_fourth.cs",
+              "RelativeToolTip": "HotelManagement\\Migrations\\PaymentsDb\\20241106175252_fourth.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-06T17:52:52.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PaymentsDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Migrations\\PaymentsDb\\PaymentsDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "HotelManagement\\Migrations\\PaymentsDb\\PaymentsDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Migrations\\PaymentsDb\\PaymentsDbContextModelSnapshot.cs",
+              "RelativeToolTip": "HotelManagement\\Migrations\\PaymentsDb\\PaymentsDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABcAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-19T05:06:00.719Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PaymentsDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Payment\\PaymentsDbContext.cs",
+              "RelativeDocumentMoniker": "HotelManagement\\Payment\\PaymentsDbContext.cs",
+              "ToolTip": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Payment\\PaymentsDbContext.cs",
+              "RelativeToolTip": "HotelManagement\\Payment\\PaymentsDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-19T04:56:52.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Payments.cs",
+              "DocumentMoniker": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Payment\\Payments.cs",
+              "RelativeDocumentMoniker": "HotelManagement\\Payment\\Payments.cs",
+              "ToolTip": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Payment\\Payments.cs",
+              "RelativeToolTip": "HotelManagement\\Payment\\Payments.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-06T17:39:37.871Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RoomsDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Room\\RoomsDbContext.cs",
+              "RelativeDocumentMoniker": "HotelManagement\\Room\\RoomsDbContext.cs",
+              "ToolTip": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Room\\RoomsDbContext.cs",
+              "RelativeToolTip": "HotelManagement\\Room\\RoomsDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-06T16:35:42.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Rooms.cs",
+              "DocumentMoniker": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Room\\Rooms.cs",
+              "RelativeDocumentMoniker": "HotelManagement\\Room\\Rooms.cs",
+              "ToolTip": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Room\\Rooms.cs",
+              "RelativeToolTip": "HotelManagement\\Room\\Rooms.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-06T16:35:14.201Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Program.cs",
+              "RelativeDocumentMoniker": "HotelManagement\\Program.cs",
+              "ToolTip": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Program.cs",
+              "RelativeToolTip": "HotelManagement\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-19T04:56:07.692Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Guests.cs",
+              "DocumentMoniker": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Guest\\Guests.cs",
+              "RelativeDocumentMoniker": "HotelManagement\\Guest\\Guests.cs",
+              "ToolTip": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Guest\\Guests.cs",
+              "RelativeToolTip": "HotelManagement\\Guest\\Guests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-05T19:02:22.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "GuestsDbcontext.cs",
+              "DocumentMoniker": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Guest\\GuestsDbcontext.cs",
+              "RelativeDocumentMoniker": "HotelManagement\\Guest\\GuestsDbcontext.cs",
+              "ToolTip": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Guest\\GuestsDbcontext.cs",
+              "RelativeToolTip": "HotelManagement\\Guest\\GuestsDbcontext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-05T19:03:23.483Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Views\\Access\\Login.cshtml",
+              "RelativeDocumentMoniker": "HotelManagement\\Views\\Access\\Login.cshtml",
+              "ToolTip": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Views\\Access\\Login.cshtml",
+              "RelativeToolTip": "HotelManagement\\Views\\Access\\Login.cshtml",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAACwAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-05T13:30:01.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "HotelManagement\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "HotelManagement\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAAACcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-06T18:34:29.459Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "HotelManagement\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "HotelManagement\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACMAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2024-11-05T14:00:07.261Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "HotelManagement\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "HotelManagement\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-06T17:28:10.519Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "RoomsController.cs",
+              "DocumentMoniker": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Controllers\\RoomsController.cs",
+              "RelativeDocumentMoniker": "HotelManagement\\Controllers\\RoomsController.cs",
+              "ToolTip": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Controllers\\RoomsController.cs",
+              "RelativeToolTip": "HotelManagement\\Controllers\\RoomsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-06T16:48:07.443Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Views\\Guests\\Delete.cshtml",
+              "RelativeDocumentMoniker": "HotelManagement\\Views\\Guests\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Views\\Guests\\Delete.cshtml",
+              "RelativeToolTip": "HotelManagement\\Views\\Guests\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-05T19:43:29.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Views\\Guests\\Create.cshtml",
+              "RelativeDocumentMoniker": "HotelManagement\\Views\\Guests\\Create.cshtml",
+              "ToolTip": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Views\\Guests\\Create.cshtml",
+              "RelativeToolTip": "HotelManagement\\Views\\Guests\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-05T19:42:39.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Views\\Guests\\Index.cshtml",
+              "RelativeDocumentMoniker": "HotelManagement\\Views\\Guests\\Index.cshtml",
+              "ToolTip": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Views\\Guests\\Index.cshtml",
+              "RelativeToolTip": "HotelManagement\\Views\\Guests\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-05T19:44:29.142Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Views\\Guests\\Edit.cshtml",
+              "RelativeDocumentMoniker": "HotelManagement\\Views\\Guests\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Views\\Guests\\Edit.cshtml",
+              "RelativeToolTip": "HotelManagement\\Views\\Guests\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-05T19:44:00.175Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "HotelManagement\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "HotelManagement\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-14T11:52:08.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "HotelManagement\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "HotelManagement\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-05T13:17:22.496Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "GuestsController.cs",
+              "DocumentMoniker": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Controllers\\GuestsController.cs",
+              "RelativeDocumentMoniker": "HotelManagement\\Controllers\\GuestsController.cs",
+              "ToolTip": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Controllers\\GuestsController.cs",
+              "RelativeToolTip": "HotelManagement\\Controllers\\GuestsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-05T19:37:23.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "20241105192818_first.cs",
+              "DocumentMoniker": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Migrations\\20241105192818_first.cs",
+              "RelativeDocumentMoniker": "HotelManagement\\Migrations\\20241105192818_first.cs",
+              "ToolTip": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Migrations\\20241105192818_first.cs",
+              "RelativeToolTip": "HotelManagement\\Migrations\\20241105192818_first.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-05T19:28:18.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "BookingsDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Booking\\BookingsDbContext.cs",
+              "RelativeDocumentMoniker": "HotelManagement\\Booking\\BookingsDbContext.cs",
+              "ToolTip": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Booking\\BookingsDbContext.cs",
+              "RelativeToolTip": "HotelManagement\\Booking\\BookingsDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-06T17:02:27.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Bookings.cs",
+              "DocumentMoniker": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Booking\\Bookings.cs",
+              "RelativeDocumentMoniker": "HotelManagement\\Booking\\Bookings.cs",
+              "ToolTip": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Booking\\Bookings.cs",
+              "RelativeToolTip": "HotelManagement\\Booking\\Bookings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-06T17:02:03.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "GuestsDbcontextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Migrations\\GuestsDbcontextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "HotelManagement\\Migrations\\GuestsDbcontextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\syeda\\Desktop\\HotelManagement\\HotelManagement\\Migrations\\GuestsDbcontextModelSnapshot.cs",
+              "RelativeToolTip": "HotelManagement\\Migrations\\GuestsDbcontextModelSnapshot.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAAADEAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-06T15:40:29.294Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
